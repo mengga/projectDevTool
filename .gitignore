@@ -1,0 +1,5 @@
+# Large installers go to GitHub Releases, not git.
+*.exe
+*.msi
+.DS_Store
+Thumbs.db

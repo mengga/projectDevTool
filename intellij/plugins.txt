@@ -1,0 +1,6 @@
+# 설치할 IntelliJ 플러그인 ID 목록 (한 줄에 하나)
+# ID는 https://plugins.jetbrains.com 의 플러그인 페이지 아래쪽 "Plugin ID"에서 확인합니다.
+# '#' 뒤는 주석입니다.
+#
+# 형식 예:
+#   com.example.plugin-id    # 플러그인 이름
